@@ -1,0 +1,3 @@
+**Summary:**
+
+In this practical, we implemented factorial of a number using iterative and recursive methods in Python. The iterative method uses a loop to calculate the factorial, while the recursive method uses a function that calls itself until the base condition is reached. Both methods produce the same factorial result.
